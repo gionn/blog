@@ -29,8 +29,8 @@ My resume (CV) is [here](https://gionn.net/files/giovanni-toraldo-cv.pdf).
 
 You can send me a tip via one of the following cryptos:
 
-* LTC: LewicmDTgj4jdS9kPCDEQrzwi75M4tzYqb
-* ETH: ***REMOVED***
+* BTC: ***REMOVED***
+* ETH/BNB/MATIC: ***REMOVED***
 
 [lucca]: https://goo.gl/maps/ULH2ab9wLrNGa3M86
 [1]: https://github.com/gionn
