@@ -22,10 +22,6 @@ association in the city of [Lucca][13].
 
 My resume (CV) is [here](https://gionn.net/files/giovanni-toraldo-cv.pdf).
 
-You can offer me a ☕, a 🍺 or a 🍕 via:
-
-* [Paypal](https://paypal.me/gionn)
-
 [lucca]: https://goo.gl/maps/ULH2ab9wLrNGa3M86
 [1]: https://github.com/gionn
 [2]: https://serverfault.com/users/72778/giovanni-toraldo
@@ -40,3 +36,5 @@ You can offer me a ☕, a 🍺 or a 🍕 via:
 [11]: https://github.com/Alfresco/acs-deployment
 [12]: https://github.com/Alfresco/alfresco-build-tools
 [13]: https://goo.gl/maps/aMETfPuB9MdsFVebA
+
+{% include donations.html %}
