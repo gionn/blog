@@ -107,13 +107,14 @@ sections, and the roadmap points to them, so most of the **missing basics**
 can then be added one pull request at a time by asking your agent to run
 pimp-my-repo on the repository.
 
-Clone the skills and link them into the folder your agent loads skills from:
+Put all three skills in the folder your agent loads skills from.
+pimp-my-repo is a single `SKILL.md`, so a download is enough:
 
 ```sh
 git clone https://github.com/gionn/vibe-audit-skill.git <skills-dir>/vibe-audit
 git clone https://github.com/blader/humanizer.git <skills-dir>/humanizer
-git clone https://github.com/Alfresco/alfresco-build-tools.git ~/src/alfresco-build-tools
-ln -s ~/src/alfresco-build-tools/.github/skills/pimp-my-repo <skills-dir>/pimp-my-repo
+curl -fsSL --create-dirs -o <skills-dir>/pimp-my-repo/SKILL.md \
+  https://raw.githubusercontent.com/Alfresco/alfresco-build-tools/master/.github/skills/pimp-my-repo/SKILL.md
 ```
 
 For Claude Code that's `~/.claude/skills`, or `.claude/skills` inside a single
