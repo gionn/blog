@@ -17,9 +17,6 @@ engineering. Some of my work involves the maintaining of the open source
 Previously I was developing [Cloudesire][6], the platform I co-founded in 2016 that
 later got acquired by [Engineering D.HUB][5].
 
-During the weekends I shoot with a [medieval crossbow 🎯][7] for a reenactment
-association in the city of [Lucca][13].
-
 My resume (CV) is [here](/cv/).
 
 [lucca]: https://goo.gl/maps/ULH2ab9wLrNGa3M86
@@ -29,12 +26,10 @@ My resume (CV) is [here](/cv/).
 [4]: https://www.amazon.com/OpenNebula-Cloud-Computing-Giovanni-Toraldo/dp/1849517460
 [5]: https://eng.it/dhub
 [6]: https://cloudesire.com
-[7]: https://consanpaolino.org/gallery
 [8]: https://www.hyland.com/
 [9]: https://www.alfresco.com/
 [10]: https://github.com/Alfresco/alfresco-ansible-deployment
 [11]: https://github.com/Alfresco/acs-deployment
 [12]: https://github.com/Alfresco/alfresco-build-tools
-[13]: https://goo.gl/maps/aMETfPuB9MdsFVebA
 
 {% include donations.html %}
