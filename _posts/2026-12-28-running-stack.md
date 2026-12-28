@@ -2,6 +2,7 @@
 layout: post
 title: My self-hosted running stack, built around a cheap Xiaomi band
 permalink: /2026/running-stack/
+image: /images/2026/running-stack-hero.png
 excerpt: |
     <p>A cheap Xiaomi band, a Raspberry Pi, a self-hosted dashboard, a small Android app and Claude Code: how my running data gets from my wrist to my training plan, and what broke along the way.</p>
 tags:
