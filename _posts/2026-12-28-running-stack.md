@@ -91,6 +91,8 @@ A timer on the Raspberry Pi runs mi-fitness-sync a few times a day and drops
 the new **FIT files** in a folder that Dreeve watches. There is also a "Sync
 now" button on my home dashboard, for when I'm too impatient to wait.
 
+[![Dreeve dashboard with my most recent runs and walks and a heatmap of the year](/images/2026/running-stack/dreeve-dashboard.png)](/images/2026/running-stack/dreeve-dashboard.png)
+
 The same job looks for the **walks I forgot to record**. It goes through the
 steps of each minute and turns the ones that look like a walk into an activity.
 The first version wanted a steady pace throughout, so it missed every city walk
