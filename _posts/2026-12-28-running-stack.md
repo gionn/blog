@@ -63,6 +63,7 @@ Runner Cues, my **first vibecoded** Android app.
 
 ![Heart rate tab with a maximum of 160 and a minimum of 120](/images/2026/runner-cues/heart_rate.png){: width="250"}
 ![Metronome tab set to 165 BPM](/images/2026/runner-cues/metronome.png){: width="250"}
+{: .image-row}
 
 The band can **broadcast the heart rate** over Bluetooth, so the app reads it
 directly. It says "Slow down" when I'm over my maximum and "Speed up" when I'm
@@ -72,6 +73,7 @@ with a Mi Fitness workout.
 
 ![Heart rate settings, with switches for the minimum heart rate and for starting with Mi Fitness workouts](/images/2026/runner-cues/heart_rate_settings.png){: width="250"}
 ![Metronome settings, with a switch to start with Mi Fitness workouts](/images/2026/runner-cues/metronome_settings.png){: width="250"}
+{: .image-row}
 
 When the band stops measuring, it keeps broadcasting the **last value**, and
 nothing marks it as old. The app only trusts a heart rate that keeps changing,

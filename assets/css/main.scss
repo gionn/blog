@@ -16,3 +16,12 @@ blockquote {
     margin-top: 0rem;
   }
 }
+
+.image-row {
+  display: flex;
+  gap: 1rem;
+
+  img {
+    min-width: 0;
+  }
+}
