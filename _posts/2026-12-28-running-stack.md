@@ -99,7 +99,7 @@ Each run has its heart rate zones and the **splits per kilometer**:
 
 [![Heart rate zones and per-km splits of a run in Dreeve](/images/2026/running-stack/dreeve-run.png)](/images/2026/running-stack/dreeve-run.png)
 
-The same job looks for the **walks I forgot to record**. It goes through the
+The sync job also looks for the **walks I forgot to record**. It goes through the
 steps of each minute and turns the ones that look like a walk into an activity.
 The first version wanted a steady pace throughout, so it missed every city walk
 with a few stops. Now slower minutes count too, with some extra checks to leave
