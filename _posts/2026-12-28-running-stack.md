@@ -116,6 +116,10 @@ When I ask for a change, Claude Code reads my recent runs from Dreeve through
 calendar. It also looks for sensor dropouts and keeps a list of **bad
 recordings**, so a loose strap doesn't end up breaking the heart rate analysis.
 
+[![Claude Code reviewing my last five runs from Dreeve, with pace, heart rate and splits](/images/2026/running-stack/claude-last-runs.png)](/images/2026/running-stack/claude-last-runs.png)
+
+[![Claude Code planning my next runs, after checking Dreeve, the calendar and the weather](/images/2026/running-stack/claude-plan.png)](/images/2026/running-stack/claude-plan.png)
+
 ## What broke along the way
 
 - The Xiaomi cloud has a **page size limit** that made the exporter fail. I
