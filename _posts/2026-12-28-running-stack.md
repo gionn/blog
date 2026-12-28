@@ -61,8 +61,8 @@ Mi Fitness has no spoken heart rate warnings. It does have a **metronome**, but
 it takes many taps to set up and it lags when music is playing. So I built
 Runner Cues, my **first vibecoded** Android app.
 
-![Heart rate tab with a maximum of 160 and a minimum of 120](/images/2026/runner-cues/heart_rate.png){: width="250"}
 ![Metronome tab set to 165 BPM](/images/2026/runner-cues/metronome.png){: width="250"}
+![Heart rate tab with a maximum of 160 and a minimum of 120](/images/2026/runner-cues/heart_rate.png){: width="250"}
 {: .image-row}
 
 The band can **broadcast the heart rate** over Bluetooth, so the app reads it
@@ -71,8 +71,8 @@ under the minimum. The metronome goes from 120 to 200 BPM and plays over music
 and podcasts. Both work with the **screen locked**, and can start by themselves
 with a Mi Fitness workout.
 
-![Heart rate settings, with switches for the minimum heart rate and for starting with Mi Fitness workouts](/images/2026/runner-cues/heart_rate_settings.png){: width="250"}
 ![Metronome settings, with a switch to start with Mi Fitness workouts](/images/2026/runner-cues/metronome_settings.png){: width="250"}
+![Heart rate settings, with switches for the minimum heart rate and for starting with Mi Fitness workouts](/images/2026/runner-cues/heart_rate_settings.png){: width="250"}
 {: .image-row}
 
 When the band stops measuring, it keeps broadcasting the **last value**, and
