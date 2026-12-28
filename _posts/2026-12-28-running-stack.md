@@ -95,6 +95,10 @@ now" button on my home dashboard, for when I'm too impatient to wait.
 
 [![Dreeve dashboard with my most recent runs and walks and a heatmap of the year](/images/2026/running-stack/dreeve-dashboard.png)](/images/2026/running-stack/dreeve-dashboard.png)
 
+Each run has its heart rate zones and the **splits per kilometer**:
+
+[![Heart rate zones and per-km splits of a run in Dreeve](/images/2026/running-stack/dreeve-run.png)](/images/2026/running-stack/dreeve-run.png)
+
 The same job looks for the **walks I forgot to record**. It goes through the
 steps of each minute and turns the ones that look like a walk into an activity.
 The first version wanted a steady pace throughout, so it missed every city walk
