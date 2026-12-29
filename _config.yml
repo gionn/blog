@@ -40,6 +40,9 @@ plugins:
   - jekyll-redirect-from
   - jekyll-last-modified-at
 
+include:
+  - _headers
+
 exclude:
   - Dockerfile
   - AGENTS.md

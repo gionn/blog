@@ -6,7 +6,7 @@ layout: null
 
 > {{ site.description }}
 
-Personal blog written by {{ site.author }} since 2005, covering cloud infrastructure, DevOps, open source software and personal finance. Posts are in English unless they appear under "Articoli (Italiano)". Every post is published as a rendered HTML page at the URL listed below, with its Markdown source in the GitHub repository.
+Personal blog written by {{ site.author }} since 2005, covering cloud infrastructure, DevOps, open source software and personal finance. Posts are in English unless they appear under "Articoli (Italiano)". Every page is published as HTML at the URL listed below; append `index.md` to that URL for the Markdown version.
 
 ## Core Content
 

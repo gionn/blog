@@ -1,4 +1,8 @@
 {% seo %}
+{% assign last_char = page.url | slice: -1 -%}
+{% if last_char == "/" -%}
+<link rel="alternate" type="text/markdown" href="{{ page.url | append: 'index.md' | absolute_url }}" />
+{% endif -%}
 <script>
   // Runs before first paint so an enabled easter egg doesn't flash the normal
   // palette on every navigation. Keep the key in sync with assets/js/myspace.js.
