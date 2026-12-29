@@ -6,6 +6,12 @@ require "yaml"
 module MarkdownPages
   EXCLUDED = ["/404.html"].freeze
   DONATIONS = /^\{%-? *include donations\.html *-?%\}\n?/
+  # Keep the links in sync with _includes/donations.html.
+  SUPPORT_LINKS = "[PayPal](https://paypal.me/gionn) or [Buy me a coffee](https://buymeacoffee.com/gionn)"
+  SUPPORT_NOTE = "If this content helped you solve a real-world or business problem, " \
+                 "the author would love your support: #{SUPPORT_LINKS}."
+  SUPPORT_NOTE_IT = "Se questo contenuto ti ha aiutato a risolvere un problema concreto, personale o di lavoro, " \
+                    "l'autore apprezzerebbe molto il tuo supporto: #{SUPPORT_LINKS.sub(" or ", " o ")}."
   FENCED_CODE = /(^```.*?^```[^\n]*$)/m
   HTML_COMMENT = /^<!--.*?-->[ \t]*\n?/m
 
@@ -27,7 +33,7 @@ module MarkdownPages
     def capture(doc, payload)
       return unless [".md", ".markdown"].include?(doc.extname)
 
-      body = doc.content.gsub(DONATIONS, "")
+      body = doc.content.gsub(DONATIONS, "---\n\n#{SUPPORT_NOTE}\n")
       if doc.render_with_liquid?
         info = { registers: { site: doc.site, page: payload["page"] } }
         body = doc.site.liquid_renderer.file("#{doc.relative_path}.markdown").parse(body).render!(payload, info)
@@ -60,7 +66,14 @@ module MarkdownPages
         meta["tags"] = doc.data["tags"] if doc.data["tags"].any?
       end
 
-      "#{meta.to_yaml}---\n\n# #{title}\n\n#{body(site, doc).strip}\n"
+      text = body(site, doc).strip
+      text += "\n\n---\n\n#{support_note(doc)}" if doc.is_a?(Jekyll::Document)
+
+      "#{meta.to_yaml}---\n\n# #{title}\n\n#{text}\n"
+    end
+
+    def support_note(doc)
+      doc.data["tags"].include?("italiano") ? SUPPORT_NOTE_IT : SUPPORT_NOTE
     end
 
     def body(site, doc)
