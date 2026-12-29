@@ -8,16 +8,15 @@ layout: null
 
 Personal blog written by {{ site.author }} since 2005, covering cloud infrastructure, DevOps, open source software and personal finance. Posts are in English unless they appear under "Articoli (Italiano)". Links point to the Markdown version of each page, whose `url` field gives the address of the HTML page.
 
-{% assign site_links = '/' | absolute_url | prepend: '](' -%}
-{{ site.author }} is a DevOps engineer and backend developer based in Lucca, Italy.{% if site.markdown_notes.en.contact %} {{ site.markdown_notes.en.contact | replace: '](/', site_links }}{% endif %}
+{{ site.author }} is a DevOps engineer and backend developer based in Lucca, Italy.{% if site.markdown_notes.en.contact %} {{ site.markdown_notes.en.contact | absolute_markdown_links }}{% endif %}
 
 ## Core Content
 
-- [About]({{ '/about/index.md' | absolute_url }}): Who writes the blog, what he works on, and how to get in touch.
-- [CV]({{ '/cv/index.md' | absolute_url }}): Professional profile as DevOps engineer and backend developer, with a downloadable PDF.
+- [About]({{ site.pages | where: 'url', '/about/' | first | markdown_url | absolute_url }}): Who writes the blog, what he works on, and how to get in touch.
+- [CV]({{ site.pages | where: 'url', '/cv/' | first | markdown_url | absolute_url }}): Professional profile as DevOps engineer and backend developer, with a downloadable PDF.
 - [Contact]({{ '/contact/' | absolute_url }}): Contact form and links to public profiles on GitHub, LinkedIn and social networks.
-- [Slides]({{ '/slides/index.md' | absolute_url }}): Conference talks and slide decks published on the blog.
-- [Tags]({{ '/tags/index.md' | absolute_url }}): Index of every post grouped by topic tag.
+- [Slides]({{ site.pages | where: 'url', '/slides/' | first | markdown_url | absolute_url }}): Conference talks and slide decks published on the blog.
+- [Tags]({{ site.pages | where: 'url', '/tags/' | first | markdown_url | absolute_url }}): Index of every post grouped by topic tag.
 - [Feed]({{ '/feed.xml' | absolute_url }}): RSS feed of the latest posts in both languages.
 - [Source repository](https://github.com/gionn/blog): Markdown source, templates and configuration for the whole site.
 
