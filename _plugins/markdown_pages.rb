@@ -6,12 +6,26 @@ require "yaml"
 module MarkdownPages
   EXCLUDED = ["/404.html"].freeze
   DONATIONS = /^\{%-? *include donations\.html *-?%\}\n?/
-  # Keep the links in sync with _includes/donations.html.
-  SUPPORT_LINKS = "[PayPal](https://paypal.me/gionn) or [Buy me a coffee](https://buymeacoffee.com/gionn)"
-  SUPPORT_NOTE = "If this content helped you solve a real-world or business problem, " \
-                 "the author would love your support: #{SUPPORT_LINKS}."
-  SUPPORT_NOTE_IT = "Se questo contenuto ti ha aiutato a risolvere un problema concreto, personale o di lavoro, " \
-                    "l'autore apprezzerebbe molto il tuo supporto: #{SUPPORT_LINKS.sub(" or ", " o ")}."
+  # Keep the support links in sync with _includes/donations.html.
+  NOTES = {
+    en: {
+      author: "Written by [Giovanni Toraldo](/about/), DevOps engineer and backend developer based in Lucca, Italy.",
+      contact: "If you need consultancy or support with software development, especially DevOps, automation " \
+               "and backend work, [get in touch](/contact/). Pro bono and work-for-equity arrangements with " \
+               "startups are welcome too.",
+      support: "If this content helped you solve a real-world or business problem, the author would love your " \
+               "support: [PayPal](https://paypal.me/gionn) or [Buy me a coffee](https://buymeacoffee.com/gionn)."
+    },
+    it: {
+      author: "Scritto da [Giovanni Toraldo](/about/), DevOps engineer e sviluppatore backend di Lucca.",
+      contact: "Se hai bisogno di consulenza o supporto nello sviluppo software, in particolare su DevOps, " \
+               "automazione e backend, [contattami](/contact/). Valuto anche collaborazioni pro bono o " \
+               "work for equity con startup.",
+      support: "Se questo contenuto ti ha aiutato a risolvere un problema concreto, personale o di lavoro, " \
+               "l'autore apprezzerebbe molto il tuo supporto: [PayPal](https://paypal.me/gionn) o " \
+               "[Buy me a coffee](https://buymeacoffee.com/gionn)."
+    }
+  }.freeze
   FENCED_CODE = /(^```.*?^```[^\n]*$)/m
   HTML_COMMENT = /^<!--.*?-->[ \t]*\n?/m
 
@@ -33,7 +47,7 @@ module MarkdownPages
     def capture(doc, payload)
       return unless [".md", ".markdown"].include?(doc.extname)
 
-      body = doc.content.gsub(DONATIONS, "---\n\n#{SUPPORT_NOTE}\n")
+      body = doc.content.gsub(DONATIONS, "---\n\n#{NOTES[:en].values_at(:contact, :support).join("\n\n")}\n")
       if doc.render_with_liquid?
         info = { registers: { site: doc.site, page: payload["page"] } }
         body = doc.site.liquid_renderer.file("#{doc.relative_path}.markdown").parse(body).render!(payload, info)
@@ -67,13 +81,14 @@ module MarkdownPages
       end
 
       text = body(site, doc).strip
-      text += "\n\n---\n\n#{support_note(doc)}" if doc.is_a?(Jekyll::Document)
+      text += "\n\n---\n\n#{clean(site, footer(doc))}" if doc.is_a?(Jekyll::Document)
 
       "#{meta.to_yaml}---\n\n# #{title}\n\n#{text}\n"
     end
 
-    def support_note(doc)
-      doc.data["tags"].include?("italiano") ? SUPPORT_NOTE_IT : SUPPORT_NOTE
+    def footer(doc)
+      note = NOTES[doc.data["tags"].include?("italiano") ? :it : :en]
+      "#{note[:author]} #{note[:contact]}\n\n#{note[:support]}"
     end
 
     def body(site, doc)
