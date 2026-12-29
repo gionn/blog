@@ -2,8 +2,9 @@
 
 require "yaml"
 
-# Writes an index.md next to every generated index.html.
+# Writes a Markdown copy next to every generated HTML page and exposes its path as page.markdown_url.
 module MarkdownPages
+  EXCLUDED = ["/404.html"].freeze
   DONATIONS = /^\{%-? *include donations\.html *-?%\}\n?/
   FENCED_CODE = /(^```.*?^```[^\n]*$)/m
   HTML_COMMENT = /^<!--.*?-->[ \t]*\n?/m
@@ -11,6 +12,15 @@ module MarkdownPages
   class << self
     def sources
       @sources ||= {}
+    end
+
+    def assign_urls(site)
+      (site.posts.docs + site.pages).each do |doc|
+        path = doc.destination(site.dest).delete_prefix(site.dest)
+        next if !path.end_with?(".html") || EXCLUDED.include?(path)
+
+        doc.data["markdown_url"] = path.sub(/\.html\z/, ".md")
+      end
     end
 
     # Rendering replaces the content with HTML, so the Markdown is captured before it.
@@ -26,20 +36,18 @@ module MarkdownPages
     end
 
     def write(site)
-      docs = (site.posts.docs + site.pages).select { |doc| doc.destination(site.dest).end_with?("/index.html") }
+      docs = (site.posts.docs + site.pages).select { |doc| doc.data["markdown_url"] }
       redirects, docs = docs.partition { |doc| doc.is_a?(JekyllRedirectFrom::RedirectPage) }
-      output = docs.to_h { |doc| [doc.url, document(site, doc)] }
+      by_url = docs.to_h { |doc| [doc.url, document(site, doc)] }
+      output = docs.to_h { |doc| [doc.data["markdown_url"], by_url[doc.url]] }
 
       # Redirect pages are HTML-only, so the old URL gets the Markdown of its target.
       redirects.each do |page|
         target = page.data.dig("redirect", "to").to_s.delete_prefix(site.config["url"])
-        output[page.url] = output[target] if output.key?(target)
+        output[page.data["markdown_url"]] = by_url[target] if by_url.key?(target)
       end
 
-      output.each do |url, text|
-        path = site.in_dest_dir(url, "index.md")
-        File.write(path, text)
-      end
+      output.each { |path, text| File.write(site.in_dest_dir(path), text) }
     end
 
     private
@@ -101,5 +109,6 @@ module MarkdownPages
   end
 end
 
+Jekyll::Hooks.register(:site, :pre_render) { |site| MarkdownPages.assign_urls(site) }
 Jekyll::Hooks.register(%i[posts pages], :pre_render) { |doc, payload| MarkdownPages.capture(doc, payload) }
 Jekyll::Hooks.register(:site, :post_write) { |site| MarkdownPages.write(site) }
