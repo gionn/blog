@@ -1,4 +1,7 @@
 {% seo %}
+{% if page.markdown_url -%}
+<link rel="alternate" type="text/markdown" href="{{ page.markdown_url | absolute_url }}" />
+{% endif -%}
 <script>
   // Runs before first paint so an enabled easter egg doesn't flash the normal
   // palette on every navigation. Keep the key in sync with assets/js/myspace.js.

@@ -1,0 +1,7 @@
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://gionn.net/:splat.html>; rel="canonical"
+
+/*index.md
+  ! Link
+  Link: <https://gionn.net/:splat>; rel="canonical"
