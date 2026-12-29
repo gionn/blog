@@ -27,7 +27,7 @@ module MarkdownPages
     def capture(doc, payload)
       return unless [".md", ".markdown"].include?(doc.extname)
 
-      body = doc.content.gsub(DONATIONS, "---\n\n#{notes(doc.site, "en").fetch_values("contact", "support").join("\n\n")}\n")
+      body = doc.content.gsub(DONATIONS, "#{footer(doc.site, "en", author: false)}\n")
       if doc.render_with_liquid?
         info = { registers: { site: doc.site, page: payload["page"] } }
         body = doc.site.liquid_renderer.file("#{doc.relative_path}.markdown").parse(body).render!(payload, info)
@@ -61,19 +61,19 @@ module MarkdownPages
       end
 
       text = body(site, doc).strip
-      text += "\n\n---\n\n#{clean(site, footer(site, doc))}" if doc.is_a?(Jekyll::Document)
+      if doc.is_a?(Jekyll::Document)
+        lang = doc.data["tags"].include?("italiano") ? "it" : "en"
+        text = [text, clean(site, footer(site, lang))].reject(&:empty?).join("\n\n")
+      end
 
       "#{meta.to_yaml}---\n\n# #{title}\n\n#{text}\n"
     end
 
-    def notes(site, lang)
-      site.config.fetch("markdown_notes").fetch(lang)
-    end
-
-    def footer(site, doc)
-      lang = doc.data["tags"].include?("italiano") ? "it" : "en"
-      author, contact, support = notes(site, lang).fetch_values("author", "contact", "support")
-      "#{author} #{contact}\n\n#{support}"
+    def footer(site, lang, author: true)
+      notes = site.config.dig("markdown_notes", lang) || {}
+      intro = [(notes["author"] if author), notes["contact"]].compact.join(" ")
+      text = [intro, notes["support"].to_s].reject(&:empty?).join("\n\n")
+      text.empty? ? "" : "---\n\n#{text}"
     end
 
     def body(site, doc)

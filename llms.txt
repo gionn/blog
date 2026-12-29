@@ -9,7 +9,7 @@ layout: null
 Personal blog written by {{ site.author }} since 2005, covering cloud infrastructure, DevOps, open source software and personal finance. Posts are in English unless they appear under "Articoli (Italiano)". Links point to the Markdown version of each page, whose `url` field gives the address of the HTML page.
 
 {% assign site_links = '/' | absolute_url | prepend: '](' -%}
-{{ site.author }} is a DevOps engineer and backend developer based in Lucca, Italy. {{ site.markdown_notes.en.contact | replace: '](/', site_links }}
+{{ site.author }} is a DevOps engineer and backend developer based in Lucca, Italy.{% if site.markdown_notes.en.contact %} {{ site.markdown_notes.en.contact | replace: '](/', site_links }}{% endif %}
 
 ## Core Content
 
