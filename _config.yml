@@ -43,6 +43,10 @@ plugins:
 include:
   - _headers
 
+# Without this, Liquid silently skips filters from a plugin that is not loaded.
+liquid:
+  strict_filters: true
+
 exclude:
   - Dockerfile
   - AGENTS.md

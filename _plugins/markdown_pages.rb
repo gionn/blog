@@ -109,6 +109,13 @@ module MarkdownPages
   end
 end
 
+module MarkdownUrlFilter
+  def markdown_url(doc)
+    doc["markdown_url"] || raise(ArgumentError, "no Markdown copy for #{doc["url"]}")
+  end
+end
+
+Liquid::Template.register_filter(MarkdownUrlFilter)
 Jekyll::Hooks.register(:site, :pre_render) { |site| MarkdownPages.assign_urls(site) }
 Jekyll::Hooks.register(%i[posts pages], :pre_render) { |doc, payload| MarkdownPages.capture(doc, payload) }
 Jekyll::Hooks.register(:site, :post_write) { |site| MarkdownPages.write(site) }
