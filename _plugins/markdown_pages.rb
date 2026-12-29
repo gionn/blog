@@ -6,26 +6,6 @@ require "yaml"
 module MarkdownPages
   EXCLUDED = ["/404.html"].freeze
   DONATIONS = /^\{%-? *include donations\.html *-?%\}\n?/
-  # Keep the support links in sync with _includes/donations.html.
-  NOTES = {
-    en: {
-      author: "Written by [Giovanni Toraldo](/about/), DevOps engineer and backend developer based in Lucca, Italy.",
-      contact: "If you need consultancy or support with software development, especially DevOps, automation " \
-               "and backend work, [get in touch](/contact/). Pro bono work for non-profits and " \
-               "work-for-equity arrangements with startups are welcome too.",
-      support: "If this content helped you solve a real-world or business problem, the author would love your " \
-               "support: [PayPal](https://paypal.me/gionn) or [Buy me a coffee](https://buymeacoffee.com/gionn)."
-    },
-    it: {
-      author: "Scritto da [Giovanni Toraldo](/about/), DevOps engineer e sviluppatore backend di Lucca.",
-      contact: "Se hai bisogno di consulenza o supporto nello sviluppo software, in particolare su DevOps, " \
-               "automazione e backend, [contattami](/contact/). Valuto anche collaborazioni pro bono per " \
-               "organizzazioni non profit o work for equity con startup.",
-      support: "Se questo contenuto ti ha aiutato a risolvere un problema concreto, personale o di lavoro, " \
-               "l'autore apprezzerebbe molto il tuo supporto: [PayPal](https://paypal.me/gionn) o " \
-               "[Buy me a coffee](https://buymeacoffee.com/gionn)."
-    }
-  }.freeze
   FENCED_CODE = /(^```.*?^```[^\n]*$)/m
   HTML_COMMENT = /^<!--.*?-->[ \t]*\n?/m
 
@@ -47,7 +27,7 @@ module MarkdownPages
     def capture(doc, payload)
       return unless [".md", ".markdown"].include?(doc.extname)
 
-      body = doc.content.gsub(DONATIONS, "---\n\n#{NOTES[:en].values_at(:contact, :support).join("\n\n")}\n")
+      body = doc.content.gsub(DONATIONS, "---\n\n#{notes(doc.site, "en").fetch_values("contact", "support").join("\n\n")}\n")
       if doc.render_with_liquid?
         info = { registers: { site: doc.site, page: payload["page"] } }
         body = doc.site.liquid_renderer.file("#{doc.relative_path}.markdown").parse(body).render!(payload, info)
@@ -81,14 +61,19 @@ module MarkdownPages
       end
 
       text = body(site, doc).strip
-      text += "\n\n---\n\n#{clean(site, footer(doc))}" if doc.is_a?(Jekyll::Document)
+      text += "\n\n---\n\n#{clean(site, footer(site, doc))}" if doc.is_a?(Jekyll::Document)
 
       "#{meta.to_yaml}---\n\n# #{title}\n\n#{text}\n"
     end
 
-    def footer(doc)
-      note = NOTES[doc.data["tags"].include?("italiano") ? :it : :en]
-      "#{note[:author]} #{note[:contact]}\n\n#{note[:support]}"
+    def notes(site, lang)
+      site.config.fetch("markdown_notes").fetch(lang)
+    end
+
+    def footer(site, doc)
+      lang = doc.data["tags"].include?("italiano") ? "it" : "en"
+      author, contact, support = notes(site, lang).fetch_values("author", "contact", "support")
+      "#{author} #{contact}\n\n#{support}"
     end
 
     def body(site, doc)

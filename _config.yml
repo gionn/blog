@@ -19,6 +19,37 @@ rss: rss
 disqus:
   shortname: gionn-blog
 
+# notes closing the Markdown copies of posts and the about page
+# keep the support links in sync with _includes/donations.html
+markdown_notes:
+  en:
+    author: >-
+      Written by [Giovanni Toraldo](/about/), DevOps engineer and backend
+      developer based in Lucca, Italy.
+    contact: >-
+      If you need consultancy or support with software development, especially
+      DevOps, automation and backend work, [get in touch](/contact/). Pro bono
+      work for non-profits and work-for-equity arrangements with startups are
+      welcome too.
+    support: >-
+      If this content helped you solve a real-world or business problem, the
+      author would love your support: [PayPal](https://paypal.me/gionn) or
+      [Buy me a coffee](https://buymeacoffee.com/gionn).
+  it:
+    author: >-
+      Scritto da [Giovanni Toraldo](/about/), DevOps engineer e sviluppatore
+      backend di Lucca.
+    contact: >-
+      Se hai bisogno di consulenza o supporto nello sviluppo software, in
+      particolare su DevOps, automazione e backend, [contattami](/contact/).
+      Valuto anche collaborazioni pro bono per organizzazioni non profit o work
+      for equity con startup.
+    support: >-
+      Se questo contenuto ti ha aiutato a risolvere un problema concreto,
+      personale o di lavoro, l'autore apprezzerebbe molto il tuo supporto:
+      [PayPal](https://paypal.me/gionn) o
+      [Buy me a coffee](https://buymeacoffee.com/gionn).
+
 # others
 paginate: 5
 permalink: /:year/:month/:day/:title/
