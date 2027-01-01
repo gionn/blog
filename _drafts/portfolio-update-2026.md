@@ -21,12 +21,11 @@ il benchmark, e il conto della disciplina è di circa **3 punti percentuali**.
 |:-----------------------------------------|:-------------------------------------|
 | Portare `VUAA` dal 63% al 50% dell'Equity | 52%, quasi                           |
 | Disfarmi di `XHYA`                       | Venduto ad Aprile, +1,1%             |
-| Commodity solo se DAVVERO convinto       | Non ero convinto, non ne ho comprate |
+| Commodity solo se DAVVERO convinto       | Non ne ho comprate                   |
 
 Su `VUAA` il merito è quasi tutto di **una sola operazione**: a Gennaio ne ho
-vendute 200 quote per comprare `EXUS`. Senza quello scambio sarei ancora al 63%,
-perché circa il 70% dei nuovi versamenti è finito in obbligazioni. Pensavo che
-il PAC avrebbe fatto più lavoro.
+venduto quasi un quinto per comprare `EXUS`. Il PAC da solo non sarebbe bastato,
+perché circa il 70% dei nuovi versamenti è finito in obbligazioni.
 
 Vendere in guadagno vuol dire anche pagare il 26%: circa **0,3 punti** di
 rendimento lasciati al fisco. Prima o poi li avrei pagati comunque, ma quest'anno
@@ -42,9 +41,9 @@ guadagno maggiore sono ancora lì.
 
 | Classe di Asset            | Fine 2025 | Fine 2026 | Target |
 |:---------------------------|:---------:|:---------:|:------:|
-| **Equity** (Azionario)     |   74,6%   |   69,4%   | 68,5%  |
-| **Fixed Income** (Bond)    |   22,3%   |   27,8%   | 28,5%  |
-| **Crypto**                 |   3,0%    |   2,8%    |   3%   |
+| **Equity** (Azionario)     |   74,6%   |   69,5%   | 68,5%  |
+| **Fixed Income** (Bond)    |   22,3%   |   27,6%   | 28,5%  |
+| **Crypto**                 |   3,0%    |   2,9%    |   3%   |
 
 Il target segue sempre la [regola di The Bull](https://finanzacafona.it/2021/03/scegliere-asset-allocation-the-bull.html):
 
@@ -58,9 +57,9 @@ meno** rispetto a un anno fa: 71,5%, di cui il 3% in crypto.
 
 |  Since   | TTWRR  |  IRR   |
 |:--------:|:------:|:------:|
-|   YTD    | 10,27% | 10,04% |
-|  2 anni  | 16,63% | 8,25%  |
-| Oct 2023 | 51,21% | 10,59% |
+|   YTD    | 11,21% | 10,87% |
+|  2 anni  | 17,61% | 8,71%  |
+| Oct 2023 | 52,49% | 10,94% |
 
 Il TTWRR elimina l'effetto dei flussi di cassa, l'IRR invece ne tiene conto.
 I valori sono al netto delle tasse pagate sulle vendite.
@@ -77,18 +76,18 @@ Il benchmark è sempre `VNGA80` (Vanguard LifeStrategy 80% Equity):
 
 | Portafoglio                             |   YTD   |
 |:----------------------------------------|:-------:|
-| `VNGA80`                                | ~13,4%  |
-| Il mio, se non avessi toccato nulla     | ~11,5%  |
-| Il mio, quello vero (dopo le tasse)     | 10,27%  |
+| `VNGA80`                                | 14,42%  |
+| Il mio, se non avessi toccato nulla     | ~12,3%  |
+| Il mio, quello vero (dopo le tasse)     | 11,21%  |
 
 Un singolo ETF, comprato e dimenticato, ha fatto meglio dei miei otto. Anche il
 mio stesso portafoglio, lasciato fermo a fine 2025, mi avrebbe battuto.
 
-**L'America ha vinto ancora.** Dal giorno dello scambio `VUAA` ha fatto +19% ed
-`EXUS` +13%. Ridurre gli USA mi è costato qualcosa, ma `EXUS` ha comunque chiuso
-l'anno a +16,4%: non è lì che ho perso il confronto.
+**L'America ha vinto ancora.** Dal giorno dello scambio `VUAA` ha fatto +20% ed
+`EXUS` +14%. Ridurre gli USA mi è costato qualcosa, ma `EXUS` ha comunque chiuso
+l'anno a +17,6%: non è lì che ho perso il confronto.
 
-**Ethereum ha pesato di più.** `CETH` ha chiuso a -41,6%. Valeva il 3% del
+**Ethereum ha pesato di più.** `CETH` ha chiuso a -38,3%. Valeva il 3% del
 portafoglio e da solo mi è costato più di un punto. Ho continuato a comprarlo durante l'anno per tenerlo vicino al
 3%. Ethereum mi piace come tecnologia e come progetto, quindi i miei **fun money**
 restano lì. Almeno adesso so quanto costano in un anno storto.
@@ -99,20 +98,20 @@ Il TER medio è 0,09%, come l'anno scorso.
 
 | Name | Share % | TTWRR YTD | IRR YTD | Descrizione             |
 |:----:|:-------:|:---------:|:-------:|:------------------------|
-| VUAA |  36,20  |  17,94%   | 17,79%  | SP500                   |
-| EXUS |  16,66  |  16,40%   | 15,11%  | Developed escluso USA   |
-| XGLE |  10,89  |  -1,01%   | -1,33%  | Euro Govt Bond          |
-| XEON |  9,59   |   2,14%   |  2,18%  | monetario €STR          |
-| MEUD |  9,40   |  13,82%   | 14,07%  | Stoxx 600 (europa)      |
-| X13E |  7,35   |  0,92%*   | 2,19%*  | Euro Govt Bond 1-3 anni |
-| EIMI |  7,11   |  15,01%   | 15,28%  | Emerging markets        |
-| CETH |  2,81   |  -41,59%  | -35,69% | Staked Ethereum         |
+| VUAA |  36,27  |  19,15%   | 18,69%  | SP500                   |
+| EXUS |  16,68  |  17,58%   | 16,09%  | Developed escluso USA   |
+| XGLE |  10,79  |  -1,10%   | -1,40%  | Euro Govt Bond          |
+| XEON |  9,52   |   2,20%   |  2,21%  | monetario €STR          |
+| MEUD |  9,40   |  14,89%   | 14,89%  | Stoxx 600 (europa)      |
+| X13E |  7,29   |  1,04%*   | 2,45%*  | Euro Govt Bond 1-3 anni |
+| EIMI |  7,10   |  15,88%   | 15,88%  | Emerging markets        |
+| CETH |  2,94   |  -38,29%  | -30,03% | Staked Ethereum         |
 
 \* `X13E` è in portafoglio da fine Luglio. I rendimenti delle singole posizioni sono al
 lordo delle tasse.
 
-* 🏆 **Miglior ETF:** `VUAA` +17,94%
-* 😵 **Peggior ETF:** `CETH` -41,59%, per il secondo anno di fila
+* 🏆 **Miglior ETF:** `VUAA` +19,15%
+* 😵 **Peggior ETF:** `CETH` -38,29%, per il secondo anno di fila
 
 Composizione del portafoglio:
 [![Grafico a torta dell'asset allocation](/images/2026/portfolio-update/assets-pie.png)](/images/2026/portfolio-update/assets-pie.png)
@@ -150,7 +149,7 @@ non mi dice se il piano è sbagliato.
 
 * Mantenere il 60/40 fra `XGLE` e `X13E`
 * Completare la discesa di `VUAA` al 50% dell'Equity
-* Lasciare `CETH` al 3%, senza inseguirlo oltre
+* Tenere `CETH` intorno al 3%
 
 Il mercato al momento prezza un €STR al 2,97% a Luglio 2027. Se andasse così, la
 formula mi toglierebbe un altro punto abbondante di Equity.
