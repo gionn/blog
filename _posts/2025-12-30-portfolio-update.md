@@ -42,8 +42,12 @@ Ecco i rendimenti del portafoglio su diversi orizzonti temporali:
 |  Since   | TTWRR  |  IRR   |
 |:--------:|:------:|:------:|
 |   YTD    | 5.81%  | 6.33%  |
-|  2 anni  | 25.70% | 10.51% |
-| Oct 2023 | 37.19% | 11.06% |
+|  2 anni  | 27.84% | 10.99% |
+| Oct 2023 | 34.20% | 11.02% |
+
+**Aggiornamento Gennaio 2027:** ho corretto i rendimenti a 2 anni (era 25.70%) e da
+Ottobre 2023 (era 37.19%) e il grafico dall'inizio, falsati da una quotazione
+sbagliata di fine 2023.
 
 * **TTWRR (Time-Weighted Rate of Return):** misura il rendimento eliminando
   l'effetto dei flussi di cassa.

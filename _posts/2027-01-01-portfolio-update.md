@@ -1,0 +1,220 @@
+---
+layout: post
+title: Recap Portafoglio ETF 2026
+image: /images/2026/portfolio-update/hero.png
+permalink: /2026/recap-portafoglio-etf/
+tags:
+ - italiano
+ - etf
+categories:
+  - Finanza personale
+---
+
+Il 2026 è finito ed è tempo di tirare le somme. Nel
+[recap dell'anno scorso](/2025/recap-portafogli-etf/) avevo fissato la strategia per **impormi di non cambiare idea** su tutto fino a fine
+2026: ha funzionato.
+
+## 🌍 Cosa è successo nel 2026
+
+Quasi tutto quello che ha mosso i mercati si vede a occhio nel grafico delle mie
+posizioni azionarie:
+
+[![Grafico rendimenti singole posizioni YTD](/images/2026/portfolio-update/TTWRR-equities-YTD.png)](/images/2026/portfolio-update/TTWRR-equities-YTD.png)
+
+* **Marzo, la guerra in Iran:** il 28 Febbraio Trump attacca l'Iran insieme a
+  Israele, lo [Stretto di Hormuz](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis)
+  si blocca e il petrolio schizza. A fine mese tutte le mie posizioni azionarie,
+  tranne `EIMI`, sono sotto zero.
+* **Aprile, la tregua:** il cessate il fuoco arriva a inizio mese e in un paio di
+  settimane le perdite sono recuperate.
+* **Bolla AI, no:** fino all'estate la corsa ai chip trascina soprattutto Corea e
+  Taiwan, e `EIMI` a Giugno tocca quasi +30%.
+* **Bolla AI, sì:** a Ottobre gli stessi chip fanno crollare gli emergenti, e nella
+  settimana del 16 Novembre i dubbi sull'AI e sui tassi USA
+  [travolgono tutto](https://boereport.com/2026/11/20/the-snowballing-selloff-in-global-markets/).
+  Il mio portafoglio perde quasi il 5% in una settimana, poi recupera entro fine anno.
+
+Ci sono altre due cose che nel grafico si vedono meno. Con l'energia è tornata
+l'inflazione, e la BCE ha [alzato i tassi](https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty)
+dal 2% al 2,75%. E il **dollaro**, che nel 2025 si era svalutato, ha recuperato circa
+il 10% sull'euro: l'S&P 500 in dollari ha fatto [solo +6%](https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/) (dividendi
+esclusi), mentre il mio `VUAA` in euro segna +19%.
+
+## ✅ Gli obiettivi del 2026
+
+| Obiettivo                                                 | Ad oggi                  |
+|:----------------------------------------------------------|:-------------------------|
+| Portare `VUAA` dal 63% al 50% dell'Equity                 | 52%                      |
+| Disfarmi di `XHYA`                                        | Venduto ad Aprile        |
+| Guardare le commodity, comprarle solo se DAVVERO convinto | Non ne ho comprate       |
+
+Su `VUAA` il merito è quasi tutto di **una sola operazione**: a Gennaio ne ho
+venduto quasi un quinto per comprare `EXUS`. L'anno scorso avevo scritto
+"ridurre gradualmente", ma il PAC da solo non sarebbe bastato: circa il 70% dei
+nuovi versamenti è finito in obbligazioni.
+
+Vendere in guadagno vuol dire anche pagare il 26%: circa **0,3 punti** di
+rendimento lasciati al fisco. Prima o poi li avrei pagati comunque, ma quest'anno
+si vedono.
+
+Potevano essere un po' di più. Ho quote di `VUAA` suddivise su due broker,
+perché non mi fido a mettere l'intero portafogli su uno solo. Ognuno però
+calcola la plusvalenza sul **proprio prezzo di carico**. Ho venduto quelle su
+Directa, che avevo comprato più di recente (a prezzi più alti), e ho pagato
+circa il **40% di tasse in meno** rispetto a vendere le altre. Ovviamente è solo
+un rinvio, prima o poi toccherà anche a quelle.
+
+`XHYA` era una posizione piccola, e l'ho chiusa per tenere separate la parte
+**speculativa** (Equity) e quella **difensiva** (Fixed Income), come avevo scritto
+l'anno scorso.
+
+Sulle **commodity** sono rimasto a guardare. Il prezzo dell'oro mi sembrava gonfiato:
+[`SGLD`](https://www.justetf.com/it/etf-profile.html?isin=IE00B579F325) (oro fisico) a
+inizio Marzo era già a +22%, poi ha perso più di un quarto e ha chiuso l'anno a -10,5%.
+Per ora ho fatto bene a starci lontano. Un paniere di commodity come
+[`CMOD`](https://www.justetf.com/it/etf-profile.html?isin=IE00BD6FTQ80) (Bloomberg
+Commodity) invece mi avrebbe aiutato: spinto dal petrolio, ha chiuso a **+25,6%**.
+Avrei potuto comprarlo? Sì. L'ho fatto? No. Pazienza, nessuno ha la sfera di
+cristallo.
+
+## 📊 Asset allocation
+
+| Classe di Asset            | Fine 2025 | Fine 2026 | Target |
+|:---------------------------|:---------:|:---------:|:------:|
+| **Equity** (Azionario)     |   74,6%   |   69,5%   | 68,5%  |
+| **Fixed Income** (Bond)    |   22,3%   |   27,6%   | 28,5%  |
+| **Crypto**                 |   3,0%    |   2,9%    |   3%   |
+
+Il target segue sempre la [regola di The Bull](https://finanzacafona.it/2021/03/scegliere-asset-allocation-the-bull.html):
+
+> % Equity = 125 - la mia età - ([€STR](https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html) * 5)
+
+Nel 2026 la BCE ha alzato i tassi tre volte e l'€STR è passato da 1,93% a 2,70%.
+A Novembre ho compiuto 40 anni, quindi la formula mi chiede quasi **5 punti di
+Equity in meno** rispetto a un anno fa: 71,5%, di cui il 3% in crypto.
+
+## 📈 Rendimenti
+
+|  Since   | TTWRR  |  IRR   |
+|:--------:|:------:|:------:|
+|   YTD    | 11,21% | 10,87% |
+|  2 anni  | 17,61% | 8,71%  |
+| Oct 2023 | 49,24% | 10,94% |
+
+Il TTWRR elimina l'effetto dei flussi di cassa, l'IRR invece ne tiene conto.
+I valori sono al netto delle tasse pagate sulle vendite.
+
+Il TTWRR da Ottobre 2023 pubblicato l'anno scorso (37,19%) era **gonfiato** di circa
+3 punti da una quotazione sbagliata: ho corretto anche quel post.
+
+Grafico TTWRR YTD (2026):
+[![Grafico TTWRR YTD 2026](/images/2026/portfolio-update/TTWRR-YTD.png)](/images/2026/portfolio-update/TTWRR-YTD.png)
+
+Grafico TTWRR dall'inizio:
+[![Grafico TTWRR dall'inizio](/images/2026/portfolio-update/TTWRR-inception.png)](/images/2026/portfolio-update/TTWRR-inception.png)
+
+## 🔍 Confronto con il benchmark
+
+Uso sempre `VNGA80` (Vanguard LifeStrategy 80% Equity), la linea tratteggiata
+nei grafici, perché ha una asset allocation simile alla mia (o meglio, la
+aveva). Il mio obiettivo non è batterlo: mi aspetto che il portafoglio segua
+**grossomodo** lo stesso andamento. Preferisco comunque gestirlo con ETF
+separati, perché ho più **flessibilità** e posso tenerlo in linea con i miei
+obiettivi, che nel tempo potrebbero cambiare.
+
+| Portafoglio                             |   YTD   |
+|:----------------------------------------|:-------:|
+| `VNGA80`                                | 14,37%  |
+| Il mio, se non avessi toccato nulla     | ~12,3%  |
+| Il mio, quello vero (dopo le tasse)     | 11,21%  |
+
+L'andamento è stato simile, ma sono rimasto indietro di circa 3 punti. In parte
+è normale, perché i due portafogli sono ovviamente leggermente diversi: `VNGA80`
+tiene l'80% in azioni, io ho chiuso l'anno al 69,5%. Anche il mio stesso
+portafoglio, lasciato fermo a fine 2025, avrebbe reso un punto in più.
+
+**Meno America.** Punto a tenere l'SP500 al 50% dell'Equity, mentre in `VNGA80` gli
+USA pesano di più. L'avevo deciso per i multipli elevati del mercato USA e per il
+mio comfort psicologico, non per guadagnare di più nel 2026. Dal giorno dello
+scambio `VUAA` ha fatto +20% ed `EXUS` +14%, quindi quest'anno mi è costato qualcosa.
+
+**Ethereum ha pesato di più.** `CETH` ha chiuso a -38,3%. Valeva il 3% del
+portafoglio e da solo mi è costato più di un punto. Ho continuato a comprarlo durante
+l'anno per tenerlo vicino al 3%. Ethereum mi piace come tecnologia e come
+progetto, quindi i miei **fun money** restano lì. Almeno adesso so quanto costano in un anno storto.
+
+## 📋 Dettaglio posizioni
+
+Il TER medio è 0,09%, come l'anno scorso.
+
+| Name | Share % | TTWRR YTD | IRR YTD | Descrizione             |
+|:----:|:-------:|:---------:|:-------:|:------------------------|
+| VUAA |  36,27  |  19,15%   | 18,69%  | SP500                   |
+| EXUS |  16,68  |  17,58%   | 16,09%  | Developed escluso USA   |
+| XGLE |  10,79  |  -1,10%   | -1,40%  | Euro Govt Bond          |
+| XEON |  9,52   |   2,20%   |  2,21%  | monetario €STR          |
+| MEUD |  9,40   |  14,89%   | 14,89%  | Stoxx 600 (europa)      |
+| X13E |  7,29   |  1,04%*   | 2,45%*  | Euro Govt Bond 1-3 anni |
+| EIMI |  7,10   |  15,88%   | 15,88%  | Emerging markets        |
+| CETH |  2,94   |  -38,29%  | -30,03% | Staked Ethereum         |
+|      | 100,00  |           | 10,87%  |                         |
+
+\* `X13E` è in portafoglio da fine Luglio. I rendimenti delle singole
+posizioni sono al lordo delle tasse, il totale è al netto.
+
+* 🏆 **Miglior ETF:** `VUAA` +19,15%
+* 😵 **Peggior ETF:** `CETH` -38,29%, per il secondo anno di fila
+
+Composizione del portafoglio:
+[![Grafico a torta dell'asset allocation](/images/2026/portfolio-update/assets-pie.png)](/images/2026/portfolio-update/assets-pie.png)
+
+Come sono andate le singole posizioni dall'inizio:
+[![Grafico rendimenti singole posizioni dall'inizio](/images/2026/portfolio-update/TTWRR-equities-inception.png)](/images/2026/portfolio-update/TTWRR-equities-inception.png)
+
+## 🧠 Lezioni apprese
+
+Nel 2025 avevo comprato `XGLE` per avere un vantaggio in caso di taglio dei tassi
+e per rendimenti potenzialmente migliori di `XEON`. È successo il contrario: i
+tassi sono saliti, `XGLE` ha chiuso a -1,1% e `XEON` a +2,2%. Con una duration
+intorno a 6,5 **temevo altri rialzi**, finché non ho scoperto che potevo abbassare
+la media affiancandogli `X13E`, che ha una duration di circa 1,75.
+
+L'anno scorso non avevo messo il grafico delle obbligazioni, probabilmente perché era
+**dannatamente noioso**. Quest'anno un po' meno:
+
+[![Grafico rendimenti obbligazioni YTD](/images/2026/portfolio-update/TTWRR-bonds-YTD.png)](/images/2026/portfolio-update/TTWRR-bonds-YTD.png)
+
+`XGLE` è arrivato a perdere il 3% a fine Settembre, mentre `X13E` nello stesso
+momento era sotto solo dello 0,3%. Tutta la parte obbligazionaria ha chiuso a circa
++0,5%.
+
+Il mix che ho scelto è 60% `XGLE` e 40% `X13E`:
+
+> 0,60 * 6,52 + 0,40 * 1,75 = **4,6**
+
+In pratica, se i tassi salgono di un punto perdo circa il 4,6% invece del 6,5%.
+Contando anche `XEON`, che ha duration quasi zero, tutto il Fixed Income scende
+a circa 3.
+
+Ad Agosto e Settembre ho ripreso a comprare un po' di `VUAA`: era sceso di circa
+il 2% in due settimane e il suo peso era tornato al 50% dell'Equity, cioè al mio
+target. Da lì è risalito più del resto, e infatti chiudo l'anno al 52%.
+
+Le differenze con il benchmark vengono da **scelte già scritte** qui l'anno
+scorso: meno USA, un po' di crypto e l'Equity che scende quando lo chiede la
+regola. Quest'anno mi sono costate qualcosa, non è detto che succederà anche in
+futuro ma la costante è la mia rilassatezza nel seguire il piano.
+
+## 🚀 Obiettivi per il 2027
+
+* Mantenere il 60/40 fra `XGLE` e `X13E`
+* Completare la discesa di `VUAA` al 50% dell'Equity
+* Tenere `CETH` intorno al 3%
+
+Il mercato al momento prezza un €STR al 2,97% a Luglio 2027. Se andasse così, la
+formula mi toglierebbe un altro punto abbondante di Equity.
+
+## Note
+
+Grafici e statistiche elaborate con
+[Portfolio Performance](https://www.portfolio-performance.info).
