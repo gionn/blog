@@ -41,9 +41,13 @@ Ecco i rendimenti del portafoglio su diversi orizzonti temporali:
 
 |  Since   | TTWRR  |  IRR   |
 |:--------:|:------:|:------:|
-|   YTD    | 5.81%  | 6.33%  |
-|  2 anni  | 25.70% | 10.51% |
-| Oct 2023 | 37.19% | 11.06% |
+|   YTD    | 5.76%  | 6.26%  |
+|  2 anni  | 27.84% | 10.99% |
+| Oct 2023 | 34.20% | 11.02% |
+
+**Aggiornamento Gennaio 2027:** ho corretto i rendimenti a 2 anni (era 25.70%) e da
+Ottobre 2023 (era 37.19%) e il grafico dall'inizio, falsati da una quotazione
+sbagliata di fine 2023. Ho ricalcolato anche quelli del 2025 (erano 5.81% e 6.33%).
 
 * **TTWRR (Time-Weighted Rate of Return):** misura il rendimento eliminando
   l'effetto dei flussi di cassa.
@@ -80,7 +84,7 @@ singola posizione (TER medio 0,09%):
 | EIMI |  8.07   |  15.56%   | 17.29%  | Emerging markets      |
 | CETH |  3.02   |  -7.44%   | -8.15%  | Staked Ethereum       |
 | XHYA |  0.71   |   1.41%   |  4.15%  | High Yield Europa     |
-|      | 100.00  |           |  6.33%  |                       |
+|      | 100.00  |           |  6.26%  |                       |
 
 * 🏆 **Miglior ETF:** `MEUD` +17.80%
 * 😵 **Peggior ETF:** `CETH` -7.44%

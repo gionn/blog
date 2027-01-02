@@ -42,3 +42,24 @@ The heart in the sidebar icon row (`_includes/custom-icon-links.html`, after the
 - Use bold (`<strong>`) on 2-3 words at most, and use it freely every 2-3 lines to help readers skim.
 - Images go in `images/YYYY/` and are auto-optimized by pre-commit hooks.
 - Permalinks: prefer year-only for new posts (`/2026/slug/`), but many legacy posts use the default `/:year/:month/:day/:title/` pattern unless they set `permalink:` explicitly.
+
+## Hero images
+
+When drafting a new post, propose a hero in the house style without being asked: describe the idea in a line or two, then draw it. Skip it when a real photo or screenshot tells the story better.
+
+Heroes are hand-written SVGs kept in `_heroes/<post-slug>.svg` (Jekyll ignores the folder) and rendered to PNG in `images/YYYY/`. Start from an existing source such as `_heroes/portfolio-update-2026.svg`. `images/2026/running-stack-hero.png` and `images/2026/vibe-audit-hero.png` are the other references for the look.
+
+- Canvas 1408x768. Flat shapes, rounded corners, one soft tan drop shadow under the main objects. No gradients, outlines around objects, or photorealism.
+- Background `#FCF6E9` with three large circles bleeding off the edges (`#F2E5C8`, `#F4E6CC`), plus two or three four-point stars and a few small dots.
+- Palette: navy `#3D405B`, dark `#2B2D42`, coral `#E07A5F`, sage `#81B29A`, yellow `#F2B84B`, tan `#C9A066`, sand `#D9CDB4`, paper `#FFFEF9`. Sage means good, coral means bad or is the accent.
+- Two to four everyday objects that tell the point of the post (clipboard, app window, phone, receipt), optionally joined by a looping coral thread.
+- Text in DejaVu Sans, short, in the language of the post. Titles bold with a short coral underline. End a checklist with a punchline.
+- Any number shown must match the post. Never show euro amounts from the portfolio.
+
+Render, then look at the PNG before using it (overlaps, clipped text):
+
+```bash
+google-chrome --headless=new --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=1408,768 --screenshot=images/YYYY/<post-slug>-hero.png \
+  "file://$PWD/_heroes/<post-slug>.svg"
+```
