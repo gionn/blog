@@ -9,6 +9,13 @@ bundle exec jekyll build    # build static output to _site/
 
 Pre-commit hooks run automatically on commit and optimize images via `jpegoptim` and `optipng`. If they modify an image, re-stage it and commit again.
 
+### Bumping Ruby and Node.js
+
+- `.ruby-version` and `.node-version`: read by mise locally and by Cloudflare Pages. Use the exact default versions of the [Pages build image](https://developers.cloudflare.com/pages/configuration/build-image/), patch included: other versions have to be installed on every deploy, which makes it slow.
+- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. The tag is `<Ruby major.minor>-<Node.js major>` and must match the two files above. Do not drop the Node.js part: the plain `3.4` tag is no longer rebuilt. Dependabot only refreshes the digest: new Ruby minors and majors are ignored in `.github/dependabot.yml`, so bump those by hand.
+
+Then run `bundle install` and `bundle exec jekyll build`.
+
 ## Architecture
 
 Static Jekyll blog using the [Hydeout](https://github.com/fongandrew/hydeout) theme. Minimal customization — one layout override (`_layouts/post.html`, which also appends a muted "View source on GitHub" link after the tags) and four includes (`_includes/`).
