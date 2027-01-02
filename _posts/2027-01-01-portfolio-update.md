@@ -48,34 +48,41 @@ esclusi), mentre il mio `VUAA` in euro segna +19%.
 | Disfarmi di `XHYA`                                        | Venduto ad Aprile        |
 | Guardare le commodity, comprarle solo se DAVVERO convinto | Non ne ho comprate       |
 
-Su `VUAA` il merito è quasi tutto di **una sola operazione**: a Gennaio ne ho
-venduto quasi un quinto per comprare `EXUS`. L'anno scorso avevo scritto
-"ridurre gradualmente", ma il PAC da solo non sarebbe bastato: circa il 70% dei
-nuovi versamenti è finito in obbligazioni.
+L'anno scorso avevo scritto che avrei ridotto `VUAA` "gradualmente", ma con il
+solo PAC sarebbe stato impossibile. Così a Gennaio ne ho **venduto quasi un
+quinto** e ci ho comprato `EXUS`.
 
 Vendere in guadagno vuol dire anche pagare il 26%: circa **0,3 punti** di
-rendimento lasciati al fisco. Prima o poi li avrei pagati comunque, ma quest'anno
-si vedono.
+rendimento lasciati al fisco.
 
-Potevano essere un po' di più. Ho quote di `VUAA` suddivise su due broker,
+Però potevano essere un po' di più. Ho quote di `VUAA` suddivise su due broker,
 perché non mi fido a mettere l'intero portafogli su uno solo. Ognuno però
 calcola la plusvalenza sul **proprio prezzo di carico**. Ho venduto quelle su
 Directa, che avevo comprato più di recente (a prezzi più alti), e ho pagato
 circa il **40% di tasse in meno** rispetto a vendere le altre. Ovviamente è solo
-un rinvio, prima o poi toccherà anche a quelle.
+un rinvio, prima o poi toccherà anche a quelle (le tasse sono una delle poche
+certezze che abbiamo nella vita).
 
 `XHYA` era una posizione piccola, e l'ho chiusa per tenere separate la parte
 **speculativa** (Equity) e quella **difensiva** (Fixed Income), come avevo scritto
 l'anno scorso.
 
-Sulle **commodity** sono rimasto a guardare. Il prezzo dell'oro mi sembrava gonfiato:
-[`SGLD`](https://www.justetf.com/it/etf-profile.html?isin=IE00B579F325) (oro fisico) a
-inizio Marzo era già a +22%, poi ha perso più di un quarto e ha chiuso l'anno a -10,5%.
-Per ora ho fatto bene a starci lontano. Un paniere di commodity come
-[`CMOD`](https://www.justetf.com/it/etf-profile.html?isin=IE00BD6FTQ80) (Bloomberg
-Commodity) invece mi avrebbe aiutato: spinto dal petrolio, ha chiuso a **+25,6%**.
-Avrei potuto comprarlo? Sì. L'ho fatto? No. Pazienza, nessuno ha la sfera di
-cristallo.
+Sulle **commodity** sono rimasto a guardare. Il prezzo dell'oro mi sembrava
+gonfiato:
+[`SGLD`](https://www.justetf.com/it/etf-profile.html?isin=IE00B579F325) (oro
+fisico) a inizio Marzo era già a circa +20%, poi è calato per quasi tutto il
+resto dell'anno e ha chiuso a circa -10%. Col senno di poi, ho fatto bene
+a starci lontano.
+
+Non guardavo solo l'oro, ma anche un paniere di commodity come
+[`CMOD`](https://www.justetf.com/it/etf-profile.html?isin=IE00BD6FTQ80)
+(Bloomberg Commodity), che invece avrebbe aiutato parecchio: spinto dal petrolio,
+ha chiuso a **+25,6%**. Avrei potuto comprarlo? Sì. L'ho fatto? No. Pazienza,
+nessuno ha la sfera di cristallo.
+
+Per il futuro sinceramente non sono ancora convinto: in generale non mi
+piacciono gli asset che non producono flussi di cassa, e i bond sembrano tornare
+ad offrire rendimenti interessanti.
 
 ## 📊 Asset allocation
 
@@ -103,9 +110,6 @@ Equity in meno** rispetto a un anno fa: 71,5%, di cui il 3% in crypto.
 
 Il TTWRR elimina l'effetto dei flussi di cassa, l'IRR invece ne tiene conto.
 I valori sono al netto delle tasse pagate sulle vendite.
-
-Il TTWRR da Ottobre 2023 pubblicato l'anno scorso (37,19%) era **gonfiato** di circa
-3 punti da una quotazione sbagliata: ho corretto anche quel post.
 
 Grafico TTWRR YTD (2026):
 [![Grafico TTWRR YTD 2026](/images/2026/portfolio-update/TTWRR-YTD.png)](/images/2026/portfolio-update/TTWRR-YTD.png)
@@ -140,8 +144,9 @@ scambio `VUAA` ha fatto +20% ed `EXUS` +14%, quindi quest'anno mi è costato qua
 
 **Ethereum ha pesato di più.** `CETH` ha chiuso a -38,3%. Valeva il 3% del
 portafoglio e da solo mi è costato più di un punto. Ho continuato a comprarlo durante
-l'anno per tenerlo vicino al 3%. Ethereum mi piace come tecnologia e come
-progetto, quindi i miei **fun money** restano lì. Almeno adesso so quanto costano in un anno storto.
+l'anno per tenerlo vicino al 3%. L'unica vendita, ad Agosto, è stata di poche quote.
+Ethereum mi piace come tecnologia e come progetto, quindi i miei **fun money**
+restano lì. Almeno adesso so quanto costano in un anno storto.
 
 ## 📋 Dettaglio posizioni
 
@@ -207,9 +212,11 @@ futuro ma la costante è la mia rilassatezza nel seguire il piano.
 
 ## 🚀 Obiettivi per il 2027
 
-* Mantenere il 60/40 fra `XGLE` e `X13E`
-* Completare la discesa di `VUAA` al 50% dell'Equity
-* Tenere `CETH` intorno al 3%
+* Mantenere l'allocazione attuale fra tutte le asset class
+* Continuare a monitorare i rendimenti obbligazionari e aggiustare la duration
+  se necessario
+* Continuare a seguire il piano senza farsi influenzare troppo dalle
+  oscillazioni di mercato
 
 Il mercato al momento prezza un €STR al 2,97% a Luglio 2027. Se andasse così, la
 formula mi toglierebbe un altro punto abbondante di Equity.
