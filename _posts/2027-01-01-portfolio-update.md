@@ -56,7 +56,7 @@ Vendere in guadagno vuol dire anche pagare il 26%: circa **0,3 punti** di
 rendimento lasciati al fisco.
 
 Però potevano essere un po' di più. Ho quote di `VUAA` suddivise su due broker,
-perché non mi fido a mettere l'intero portafogli su uno solo. Ognuno però
+perché non mi fido a mettere l'intero portafoglio su uno solo. Ognuno
 calcola la plusvalenza sul **proprio prezzo di carico**. Ho venduto quelle su
 Directa, che avevo comprato più di recente (a prezzi più alti), e ho pagato
 circa il **40% di tasse in meno** rispetto a vendere le altre. Ovviamente è solo
@@ -96,7 +96,7 @@ Il target segue sempre la [regola di The Bull](https://finanzacafona.it/2021/03/
 
 > % Equity = 125 - la mia età - ([€STR](https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html) * 5)
 
-Nel 2026 la BCE ha alzato i tassi tre volte e l'€STR è passato da 1,93% a 2,70%.
+Nel 2026 la BCE ha alzato i tassi tre volte e l'€STR è passato dall'1,93% al 2,70%.
 A Novembre ho compiuto 40 anni, quindi la formula mi chiede quasi **5 punti di
 Equity in meno** rispetto a un anno fa: 71,5%, di cui il 3% in crypto.
 
@@ -120,7 +120,7 @@ Grafico TTWRR dall'inizio:
 ## 🔍 Confronto con il benchmark
 
 Uso sempre `VNGA80` (Vanguard LifeStrategy 80% Equity), la linea tratteggiata
-nei grafici, perché ha una asset allocation simile alla mia (o meglio, la
+nei grafici, perché ha un'asset allocation simile alla mia (o meglio, la
 aveva). Il mio obiettivo non è batterlo: mi aspetto che il portafoglio segua
 **grossomodo** lo stesso andamento. Preferisco comunque gestirlo con ETF
 separati, perché ho più **flessibilità** e posso tenerlo in linea con i miei
@@ -133,7 +133,7 @@ obiettivi, che nel tempo potrebbero cambiare.
 | Il mio, quello vero (dopo le tasse)     | 11,21%  |
 
 L'andamento è stato simile, ma sono rimasto indietro di circa 3 punti. In parte
-è normale, perché i due portafogli sono ovviamente leggermente diversi: `VNGA80`
+è normale, perché i due portafogli sono un po' diversi: `VNGA80`
 tiene l'80% in azioni, io ho chiuso l'anno al 69,5%. Anche il mio stesso
 portafoglio, lasciato fermo a fine 2025, avrebbe reso un punto in più.
 
@@ -207,12 +207,13 @@ target. Da lì è risalito più del resto, e infatti chiudo l'anno al 52%.
 
 Le differenze con il benchmark vengono da **scelte già scritte** qui l'anno
 scorso: meno USA, un po' di crypto e l'Equity che scende quando lo chiede la
-regola. Quest'anno mi sono costate qualcosa, non è detto che succederà anche in
-futuro ma la costante è la mia rilassatezza nel seguire il piano.
+regola. Quest'anno mi sono costate qualcosa e non è detto che succeda anche in
+futuro, ma la costante è la mia rilassatezza nel seguire il piano.
 
 ## 🚀 Obiettivi per il 2027
 
-* Mantenere l'allocazione attuale fra tutte le asset class
+* Mantenere l'allocazione attuale fra tutte le asset class, ribilanciando
+  solo se due di queste si discostano dal target di più di 5 punti
 * Continuare a monitorare i rendimenti obbligazionari e aggiustare la duration
   se necessario
 * Continuare a seguire il piano senza farsi influenzare troppo dalle
@@ -223,5 +224,5 @@ formula mi toglierebbe un altro punto abbondante di Equity.
 
 ## Note
 
-Grafici e statistiche elaborate con
+Grafici e statistiche elaborati con
 [Portfolio Performance](https://www.portfolio-performance.info).
