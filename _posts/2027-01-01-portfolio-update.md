@@ -63,6 +63,11 @@ circa il **40% di tasse in meno** rispetto a vendere le altre. Ovviamente è sol
 un rinvio, prima o poi toccherà anche a quelle (le tasse sono una delle poche
 certezze che abbiamo nella vita).
 
+Per lo stesso motivo tengo `MEUD`, come avevo già scritto l'anno scorso: non lo
+compro più, perché l'Europa è già dentro `EXUS` che ne prende il posto, ma venderlo
+vorrebbe dire pagarci le tasse adesso e quindi ridurre l'effetto dell'**interesse
+composto**.
+
 `XHYA` era una posizione piccola, che avevo aperto per convincermi a capire
 l'andamento dei bond high yield (che è sicuramente un nome più bello di
 "spazzatura"). Quello che ho capito è che si comportano molto come le azioni, ma
@@ -116,20 +121,20 @@ Il TTWRR elimina l'effetto dei flussi di cassa, l'IRR invece ne tiene conto.
 La colonna TTWRR è il totale del periodo, le altre due sono annualizzate.
 I valori sono al netto delle tasse pagate sulle vendite.
 
+Uso sempre `VNGA80` (Vanguard LifeStrategy 80% Equity), la linea tratteggiata
+nei grafici qui sotto, perché ha un'asset allocation simile alla mia (o meglio, la
+aveva). Il mio obiettivo non è batterlo: mi aspetto che il portafoglio segua
+**grossomodo** lo stesso andamento. Preferisco comunque gestirlo con ETF
+separati, perché ho più **flessibilità** e posso tenerlo in linea con i miei
+obiettivi, che nel tempo potrebbero cambiare.
+
 Grafico TTWRR YTD (2026):
 [![Grafico TTWRR YTD 2026](/images/2026/portfolio-update/TTWRR-YTD.png)](/images/2026/portfolio-update/TTWRR-YTD.png)
 
 Grafico TTWRR dall'inizio:
 [![Grafico TTWRR dall'inizio](/images/2026/portfolio-update/TTWRR-inception.png)](/images/2026/portfolio-update/TTWRR-inception.png)
 
-## 🔍 Confronto con il benchmark
-
-Uso sempre `VNGA80` (Vanguard LifeStrategy 80% Equity), la linea tratteggiata
-nei grafici, perché ha un'asset allocation simile alla mia (o meglio, la
-aveva). Il mio obiettivo non è batterlo: mi aspetto che il portafoglio segua
-**grossomodo** lo stesso andamento. Preferisco comunque gestirlo con ETF
-separati, perché ho più **flessibilità** e posso tenerlo in linea con i miei
-obiettivi, che nel tempo potrebbero cambiare.
+## 🔍 Perché sono rimasto indietro
 
 | Portafoglio                             |   YTD   |
 |:----------------------------------------|:-------:|
@@ -157,20 +162,22 @@ restano lì. Almeno adesso so quanto costano in un anno storto.
 
 Il TER medio è 0,09%, come l'anno scorso.
 
-| Name | Share % | TTWRR YTD | IRR YTD | Descrizione             |
-|:----:|:-------:|:---------:|:-------:|:------------------------|
-| VUAA |  36,27  |  19,15%   | 18,69%  | SP500                   |
-| EXUS |  16,68  |  17,58%   | 16,09%  | Developed escluso USA   |
-| XGLE |  10,79  |  -1,10%   | -1,40%  | Euro Govt Bond          |
-| XEON |  9,52   |   2,20%   |  2,21%  | monetario €STR          |
-| MEUD |  9,40   |  14,89%   | 14,89%  | Stoxx 600 (europa)      |
-| X13E |  7,29   |  1,04%*   | 2,45%*  | Euro Govt Bond 1-3 anni |
-| EIMI |  7,10   |  15,88%   | 15,88%  | Emerging markets        |
-| CETH |  2,94   |  -38,29%  | -30,03% | Staked Ethereum         |
-|      | 100,00  |           | 10,87%  |                         |
+| Name | Share % | TTWRR YTD | IRR YTD | Descrizione               |
+|:----:|:-------:|:---------:|:-------:|:--------------------------|
+| VUAA |  36,27  |  19,15%   | 18,69%  | Azioni USA (SP500)        |
+| EXUS |  16,68  |  17,58%   | 16,09%  | Azioni mondo senza USA    |
+| XGLE |  10,79  |  -1,10%   | -1,40%  | Euro Govt Bond ~6,5 anni  |
+| XEON |  9,52   |   2,20%   |  2,21%  | monetario €STR            |
+| MEUD |  9,40   |  14,89%   | 14,89%  | Azioni Europa (Stoxx 600) |
+| X13E |  7,29   |  1,04%*   | 2,45%*  | Euro Govt Bond 1-3 anni   |
+| EIMI |  7,10   |  15,88%   | 15,88%  | Azioni paesi emergenti    |
+| CETH |  2,94   |  -38,29%  | -30,03% | Staked Ethereum           |
+|      | 100,00  |           | 10,87%  |                           |
 
-\* `X13E` è in portafoglio da fine Luglio. I rendimenti delle singole
-posizioni sono al lordo delle tasse, il totale è al netto.
+\* `X13E` è in portafoglio da fine Luglio. Per `XGLE` gli anni sono la duration media.
+
+Le tasse pagate sulle vendite sono contate solo nel 10,87% dell'ultima riga, cioè
+il rendimento di tutto il portafoglio. Quelli dei singoli ETF non ne tengono conto.
 
 * 🏆 **Miglior ETF:** `VUAA` +19,15%
 * 😵 **Peggior ETF:** `CETH` -38,29%, per il secondo anno di fila
@@ -189,8 +196,8 @@ tassi sono saliti, `XGLE` ha chiuso a -1,1% e `XEON` a +2,2%. Con una duration
 intorno a 6,5 **temevo altri rialzi**, finché non ho scoperto che potevo abbassare
 la media affiancandogli `X13E`, che ha una duration di circa 1,75.
 
-L'anno scorso non avevo messo il grafico delle obbligazioni, probabilmente perché era
-**dannatamente noioso**. Quest'anno un po' meno:
+Le obbligazioni dovrebbero essere la parte **noiosa** del portafoglio, ma nessuno
+aveva avvisato `XGLE`:
 
 [![Grafico rendimenti obbligazioni YTD](/images/2026/portfolio-update/TTWRR-bonds-YTD.png)](/images/2026/portfolio-update/TTWRR-bonds-YTD.png)
 
@@ -198,13 +205,15 @@ L'anno scorso non avevo messo il grafico delle obbligazioni, probabilmente perch
 momento era sotto solo dello 0,3%. Tutta la parte obbligazionaria ha chiuso a circa
 +0,5%.
 
-Il mix che ho scelto è 60% `XGLE` e 40% `X13E`:
+Non volevo però rinunciare del tutto al vantaggio nel caso si entri in **recessione**
+e le banche centrali taglino i tassi, che era il motivo per cui avevo comprato
+`XGLE`. Il compromesso è 60% `XGLE` e 40% `X13E`, che porta la duration media a:
 
 > 0,60 * 6,52 + 0,40 * 1,75 = **4,6**
 
-In pratica, se i tassi salgono di un punto perdo circa il 4,6% invece del 6,5%.
-Contando anche `XEON`, che ha duration quasi zero, tutto il Fixed Income scende
-a circa 3.
+Nella pratica questo si traduce in una perdita di circa il 4,6% invece del 6,5% se i
+tassi salgono di un punto, e in un guadagno più o meno uguale se scendono. Contando
+anche `XEON`, che ha duration quasi zero, tutto il Fixed Income scende a circa 3.
 
 Ad Agosto e Settembre ho ripreso a comprare un po' di `VUAA`: era sceso di circa
 il 2% in due settimane e il suo peso era tornato al 50% dell'Equity, cioè al mio
@@ -215,12 +224,20 @@ scorso: meno USA, un po' di crypto e l'Equity che scende quando lo chiede la
 regola. Quest'anno mi sono costate qualcosa e non è detto che succeda anche in
 futuro, ma la costante è la mia rilassatezza nel seguire il piano.
 
+L'idea è ridurre la **volatilità** nel caso in cui gli Stati Uniti inizino a non
+essere più quello che sono stati negli ultimi 20 anni, e allo stesso tempo ridurre
+l'impatto del **dollaro**. Il cambio ovviamente colpisce in entrambe le direzioni, e
+quest'anno avere meno dollari mi è andata male perché si è rivalutato. Nel lungo
+periodo però le fluttuazioni delle valute tendono ad assottigliarsi, quindi non ci
+perdo il sonno: anzi, preferisco un po' di **home bias** sull'euro.
+
 ## 🚀 Obiettivi per il 2027
 
 * Mantenere l'allocazione attuale fra tutte le asset class, ribilanciando
   solo se due di queste si discostano dal target di più di 5 punti
 * Continuare a monitorare i rendimenti obbligazionari e aggiustare la duration
-  se necessario
+  se necessario: se i tassi continuano a salire compro più `X13E` (breve termine),
+  se calano più `XGLE`
 * Continuare a seguire il piano senza farsi influenzare troppo dalle
   oscillazioni di mercato
 
