@@ -248,3 +248,5 @@ formula mi toglierebbe un altro punto abbondante di Equity.
 
 Grafici e statistiche elaborati con
 [Portfolio Performance](https://www.portfolio-performance.info).
+
+Discussione su [r/ItaliaPersonalFinance](https://www.reddit.com/r/ItaliaPersonalFinance/comments/1yzjyea/il_mio_recap_del_portafoglio_etf_2026/).
