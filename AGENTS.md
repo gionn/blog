@@ -9,12 +9,10 @@ bundle exec jekyll build    # build static output to _site/
 
 Pre-commit hooks run automatically on commit and optimize images via `jpegoptim` and `optipng`. If they modify an image, re-stage it and commit again.
 
-### Bumping Ruby
+### Bumping Ruby and Node.js
 
-Keep the same `major.minor` in both places:
-
-- `.ruby-version`: read by mise locally. No patch version.
-- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. Dependabot only refreshes the digest: new Ruby minors and majors are ignored in `.github/dependabot.yml`, so bump those by hand.
+- `.ruby-version` and `.node-version`: read by mise locally and by Cloudflare Pages. Use the exact default versions of the [Pages build image](https://developers.cloudflare.com/pages/configuration/build-image/), patch included: other versions have to be installed on every deploy, which makes it slow.
+- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. Keep the same Ruby `major.minor` as `.ruby-version`. Dependabot only refreshes the digest: new Ruby minors and majors are ignored in `.github/dependabot.yml`, so bump those by hand.
 
 Then run `bundle install` and `bundle exec jekyll build`.
 
