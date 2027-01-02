@@ -23,7 +23,7 @@ posizioni azionarie:
 
 * **Marzo, la guerra in Iran:** il 28 Febbraio Trump attacca l'Iran insieme a
   Israele, lo [Stretto di Hormuz](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis)
-  si blocca e il petrolio schizza. A fine mese tutte le mie posizioni azionarie,
+  si blocca e il prezzo del petrolio vola. A fine mese tutte le mie posizioni azionarie,
   tranne `EIMI`, sono sotto zero.
 * **Aprile, la tregua:** il cessate il fuoco arriva a inizio mese e in un paio di
   settimane le perdite sono recuperate.
@@ -63,7 +63,11 @@ circa il **40% di tasse in meno** rispetto a vendere le altre. Ovviamente è sol
 un rinvio, prima o poi toccherà anche a quelle (le tasse sono una delle poche
 certezze che abbiamo nella vita).
 
-`XHYA` era una posizione piccola, e l'ho chiusa per tenere separate la parte
+`XHYA` era una posizione piccola, che avevo aperto per convincermi a capire
+l'andamento dei bond high yield (che è sicuramente un nome più bello di
+"spazzatura"). Quello che ho capito è che si comportano molto come le azioni, ma
+con una volatilità minore, e alla fine offrono qualche punto percentuale in più
+dei titoli di Stato, default permettendo. L'ho chiusa per tenere separate la parte
 **speculativa** (Equity) e quella **difensiva** (Fixed Income), come avevo scritto
 l'anno scorso.
 
@@ -74,7 +78,7 @@ fisico) a inizio Marzo era già a circa +20%, poi è calato per quasi tutto il
 resto dell'anno e ha chiuso a circa -10%. Col senno di poi, ho fatto bene
 a starci lontano.
 
-Non guardavo solo l'oro, ma anche un paniere di commodity come
+In realtà, più che il singolo oro, mi piaceva l'idea di un paniere di commodity come
 [`CMOD`](https://www.justetf.com/it/etf-profile.html?isin=IE00BD6FTQ80)
 (Bloomberg Commodity), che invece avrebbe aiutato parecchio: spinto dal petrolio,
 ha chiuso a **+25,6%**. Avrei potuto comprarlo? Sì. L'ho fatto? No. Pazienza,
@@ -102,13 +106,14 @@ Equity in meno** rispetto a un anno fa: 71,5%, di cui il 3% in crypto.
 
 ## 📈 Rendimenti
 
-|  Since   | TTWRR  |  IRR   |
-|:--------:|:------:|:------:|
-|   YTD    | 11,21% | 10,87% |
-|  2 anni  | 17,61% | 8,71%  |
-| Oct 2023 | 49,24% | 10,94% |
+|  Since   | TTWRR  | TTWRR annuo | IRR annuo |
+|:--------:|:------:|:-----------:|:---------:|
+|   YTD    | 11,21% |   11,21%    |  10,87%   |
+|  2 anni  | 17,61% |    8,45%    |   8,71%   |
+| Oct 2023 | 49,24% |    13,3%    |  10,94%   |
 
 Il TTWRR elimina l'effetto dei flussi di cassa, l'IRR invece ne tiene conto.
+La colonna TTWRR è il totale del periodo, le altre due sono annualizzate.
 I valori sono al netto delle tasse pagate sulle vendite.
 
 Grafico TTWRR YTD (2026):
