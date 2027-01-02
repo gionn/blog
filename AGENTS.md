@@ -9,6 +9,15 @@ bundle exec jekyll build    # build static output to _site/
 
 Pre-commit hooks run automatically on commit and optimize images via `jpegoptim` and `optipng`. If they modify an image, re-stage it and commit again.
 
+### Bumping Ruby
+
+Keep the same `major.minor` in both places:
+
+- `.ruby-version`: read by mise locally. No patch version.
+- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. Dependabot updates this one but not `.ruby-version`, so add that change to its PR when the tag moves to a new Ruby version.
+
+Then run `bundle install` and `bundle exec jekyll build`.
+
 ## Architecture
 
 Static Jekyll blog using the [Hydeout](https://github.com/fongandrew/hydeout) theme. Minimal customization — one layout override (`_layouts/post.html`, which also appends a muted "View source on GitHub" link after the tags) and four includes (`_includes/`).
