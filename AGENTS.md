@@ -14,7 +14,7 @@ Pre-commit hooks run automatically on commit and optimize images via `jpegoptim`
 Keep the same `major.minor` in both places:
 
 - `.ruby-version`: read by mise locally. No patch version.
-- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. Dependabot updates this one but not `.ruby-version`, so add that change to its PR when the tag moves to a new Ruby version.
+- `Dockerfile`: the `timbru31/ruby-node` tag and its `sha256` digest, used by the `docker-test` workflow. Dependabot only refreshes the digest: new Ruby minors and majors are ignored in `.github/dependabot.yml`, so bump those by hand.
 
 Then run `bundle install` and `bundle exec jekyll build`.
 
